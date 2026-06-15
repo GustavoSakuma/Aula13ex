@@ -1,0 +1,21 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+    
+    char nome[20];
+    int preco1;
+    int preco2;
+    
+    
+    printf ("insira o produto: ");
+    scanf("%19s", nome);
+    
+    printf("primeiro mercado: ");
+    scanf("%d", &preco1);
+    
+    printf("primeiro mercado: ");
+    scanf("%d", &preco1);
+    
+    return 0;
+}

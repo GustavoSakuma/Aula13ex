@@ -1,0 +1,38 @@
+#include <stdio.h>
+
+void comissao(int *p1, int *p2) {
+    *p1 = *p1 + (*p1 * 0.10);
+    *p2 = *p2 + (*p2 * 0.10);
+}
+
+int main() {
+    char nome[20];
+    int preco1;
+    int preco2;
+    int preco1Original;
+    int preco2Original;
+
+    int *ptrP1 = &preco1;
+    int *ptrP2 = &preco2;
+    int *ptrOrig1 = &preco1Original;
+    int *ptrOrig2 = &preco2Original;
+
+    printf("insira o produto: ");
+    scanf("%19s", nome);
+
+    printf("primeiro mercado: ");
+    scanf("%d", ptrP1);
+
+    printf("segundo mercado: ");
+    scanf("%d", ptrP2);
+
+    *ptrOrig1 = *ptrP1;
+    *ptrOrig2 = *ptrP2;
+
+    comissao(ptrP1, ptrP2);
+
+    printf("\nmercado 1 / preço sem comissão: %d / Com comissao: %d\n", *ptrOrig1, *ptrP1);
+    printf("mercado 2 / preço sem comissão: %d / Com comissao: %d\n", *ptrOrig2, *ptrP2);
+
+    return 0;
+}
